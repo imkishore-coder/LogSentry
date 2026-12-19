@@ -1,0 +1,9 @@
+[
+    {
+        "time": "2026-12-19 09:05:20",
+        "ip": "192.168.1.50",
+        "user": "admin",
+        "failed_attempts": 5,
+        "rule_name": "Brute-force login detection"
+    }
+]
