@@ -65,5 +65,5 @@ It supports custom authentication logs and Linux SSH authentication logs. It als
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/imkishore-coder/LogSentry.git
 cd LogSentry
